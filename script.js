@@ -32,6 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // перевірка на існування елементів
     if (clickBtn && count) {
         clickBtn.onclick = function () {
+            gtag('event', 'click_btn' );
             clicks++;
             count.innerText = "Кликов: " + clicks;
 
